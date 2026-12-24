@@ -137,3 +137,4 @@ python plot_convergence.py
 - Developed visual analytics and automated correctness checks.
 
 The project originated in a university team submission; the implementation contributions described above reflect the developer's account of his individual work.
+[![AI Algorithm Tests](https://github.com/Seif-Abouelkhair/AI-Delivery-Route-Optimizer/actions/workflows/ci.yml/badge.svg)](https://github.com/Seif-Abouelkhair/AI-Delivery-Route-Optimizer/actions/workflows/ci.yml)
