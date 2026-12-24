@@ -38,3 +38,8 @@ Thumbs.db
 # Academic documentation
 README_FINAL.md
 docs/Phase_II_README.md
+# Windows application build
+.buildvenv/
+build/
+dist/
+*.spec
