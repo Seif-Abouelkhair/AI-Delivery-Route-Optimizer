@@ -1,0 +1,40 @@
+﻿# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Private configuration
+.env
+.env.*
+
+# IDE settings
+.vscode/
+.idea/
+
+# Backup files
+*_backup.py
+
+# Personal gameplay history
+human_history.csv
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# Large files
+*.zip
+*.rar
+*.mp4
+*.mov
+
+# Academic documentation
+README_FINAL.md
+docs/Phase_II_README.md
