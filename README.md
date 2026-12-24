@@ -5,7 +5,7 @@
 [![Release](https://img.shields.io/github/v/release/Seif-Abouelkhair/AI-Delivery-Route-Optimizer)](https://github.com/Seif-Abouelkhair/AI-Delivery-Route-Optimizer/releases/latest)
 [![Download Windows App](https://img.shields.io/badge/Download-Windows_App-0078D4?logo=windows)](https://github.com/Seif-Abouelkhair/AI-Delivery-Route-Optimizer/releases/latest/download/AI-Delivery-Route-Optimizer.exe)
 [![Live Dashboard](https://img.shields.io/badge/Live-Performance_Dashboard-orange?logo=plotly)](https://seif-abouelkhair.github.io/AI-Delivery-Route-Optimizer/)
-
+![AI Delivery Route Optimizer](assets/branding/social_preview.png)
 An interactive artificial intelligence project for weighted delivery routing, search visualization, algorithm benchmarking and adversarial traffic simulation. Designed and implemented by Seif Ahmed Abouelkhair as an end-to-end AI engineering portfolio project.
 
 ![Application main menu](assets/screenshots/main-menu.webp)
