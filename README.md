@@ -1,17 +1,10 @@
-
 # AI Delivery Route Optimizer
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3.14-blue" alt="Python">
-  <img src="https://img.shields.io/badge/Pygame-Simulator-green" alt="Pygame">
-  <img src="https://img.shields.io/badge/Plotly-Analytics-purple" alt="Plotly">
-  <a href="https://github.com/Seif-Abouelkhair/AI-Delivery-Route-Optimizer/actions/workflows/ci.yml">
-    <img src="https://github.com/Seif-Abouelkhair/AI-Delivery-Route-Optimizer/actions/workflows/ci.yml/badge.svg?branch=main" alt="AI Algorithm Tests">
-  </a>
-  <a href="https://github.com/Seif-Abouelkhair/AI-Delivery-Route-Optimizer/releases">
-    <img src="https://img.shields.io/github/v/release/Seif-Abouelkhair/AI-Delivery-Route-Optimizer" alt="Latest Release">
-  </a>
-</p>
+![Python](https://img.shields.io/badge/Python-3.14-blue) ![Pygame](https://img.shields.io/badge/Pygame-Simulator-green) ![Plotly](https://img.shields.io/badge/Plotly-Analytics-purple)
+[![AI Algorithm Tests](https://github.com/Seif-Abouelkhair/AI-Delivery-Route-Optimizer/actions/workflows/ci.yml/badge.svg)](https://github.com/Seif-Abouelkhair/AI-Delivery-Route-Optimizer/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/Seif-Abouelkhair/AI-Delivery-Route-Optimizer)](https://github.com/Seif-Abouelkhair/AI-Delivery-Route-Optimizer/releases/latest)
+[![Download Windows App](https://img.shields.io/badge/Download-Windows_App-0078D4?logo=windows)](https://github.com/Seif-Abouelkhair/AI-Delivery-Route-Optimizer/releases/latest/download/AI-Delivery-Route-Optimizer.exe)
+[![Live Dashboard](https://img.shields.io/badge/Live-Performance_Dashboard-orange?logo=plotly)](https://seif-abouelkhair.github.io/AI-Delivery-Route-Optimizer/)
 
 An interactive artificial intelligence project for weighted delivery routing, search visualization, algorithm benchmarking and adversarial traffic simulation. Designed and implemented by Seif Ahmed Abouelkhair as an end-to-end AI engineering portfolio project.
 
@@ -24,25 +17,31 @@ An interactive artificial intelligence project for weighted delivery routing, se
 - Interactive motorcycle driving, AI autopilot, Human vs AI comparison and recorded search playback.
 - Minimax and Alpha-Beta pruning in a separate adversarial traffic environment.
 - 110 benchmark runs with route cost, execution time, peak Python memory and optimality comparisons.
-- Automated algorithm testing through GitHub Actions.
-- Versioned software releases.
 
 ## Demonstration
 
 [Watch the silent application demonstration](https://drive.google.com/file/d/1P55ZL6yn_XJnyvqMl0asvJf-Alk0vhpr/view?usp=sharing) — a walkthrough of the simulator, search visualization and adversarial traffic modes.
 
-## Quick start
+## Download & Explore
 
-Developed on Windows with Python 3.14.2.
+| Resource | Description | Access |
+| --- | --- | --- |
+| Windows application | Standalone executable; no Python installation required | [Download](https://github.com/Seif-Abouelkhair/AI-Delivery-Route-Optimizer/releases/latest/download/AI-Delivery-Route-Optimizer.exe) |
+| Interactive dashboard | Explore 110 benchmark runs in your browser | [Open dashboard](https://seif-abouelkhair.github.io/AI-Delivery-Route-Optimizer/) |
+| Video demonstration | Walkthrough of the simulator and application modes | [Watch demo](https://drive.google.com/file/d/1P55ZL6yn_XJnyvqMl0asvJf-Alk0vhpr/view?usp=sharing) |
+| Source code | Python implementation and experimental results | [Browse repository](https://github.com/Seif-Abouelkhair/AI-Delivery-Route-Optimizer) |
 
-Clone the repository:
+### Run the Windows application
 
-```powershell
-git clone https://github.com/Seif-Abouelkhair/AI-Delivery-Route-Optimizer.git
-cd AI-Delivery-Route-Optimizer
-```
+1. Download `AI-Delivery-Route-Optimizer.exe` from [GitHub Releases](https://github.com/Seif-Abouelkhair/AI-Delivery-Route-Optimizer/releases/latest).
+2. Launch the executable.
+3. Select an application mode from the main menu.
 
-Create a virtual environment, install dependencies and launch the application:
+> The executable is unsigned, so Windows SmartScreen may display a security warning. Only run downloads from a source you trust. The bundled dashboard opens in your browser.
+
+## Quick start — from source
+
+Developed on Windows with Python 3.14.2. From the repository root:
 
 ```powershell
 python -m venv .venv
@@ -50,9 +49,7 @@ python -m venv .venv
 .\.venv\Scripts\python.exe final_game.py
 ```
 
-`final_game.py` is the full application entry point. Keep `main.py` and the other modules in the repository root.
-
-The automated algorithm tests also run on Linux through GitHub Actions using Python 3.14. Compatibility with other Python versions has not been established.
+`final_game.py` is the full application entry point. Keep `main.py` and the other modules in the repository root. Compatibility with other Python versions has not been established.
 
 ## Algorithms
 
@@ -63,9 +60,7 @@ The automated algorithm tests also run on Linux through GitHub Actions using Pyt
 | Local optimization | Hill Climbing, Simulated Annealing, Genetic Algorithm |
 | Adversarial search | Minimax, Alpha-Beta pruning |
 
-States represent `(intersection, completed_delivery_mask)`. The objective is to deliver all five packages and return to the warehouse at minimum weighted cost.
-
-H1 uses Manhattan distances and a minimum spanning tree; H2 uses weighted shortest-path distances in the same construction. Local optimization searches permutations of delivery destinations.
+States represent `(intersection, completed_delivery_mask)`. The objective is to deliver all five packages and return to the warehouse at minimum weighted cost. H1 uses Manhattan distances and a minimum spanning tree; H2 uses weighted shortest-path distances in the same construction. Local optimization searches permutations of delivery destinations.
 
 ## Application modes
 
@@ -77,16 +72,7 @@ Select any of the eleven configurations and watch the motorcycle execute the com
 
 ### Human vs AI
 
-Drive manually and compare your route with fixed-seed AI reference routes.
-
-Similarity combines:
-
-- Route sequence: 40%
-- Cost: 25%
-- Delivery order: 20%
-- Steps: 15%
-
-It is a descriptive score, not a probability or inference of human reasoning.
+Drive manually and compare your route with fixed-seed AI reference routes. Similarity combines route sequence (40%), cost (25%), delivery order (20%) and steps (15%). It is a descriptive score, not a probability or inference of human reasoning.
 
 ![Human vs AI results](assets/screenshots/human-vs-ai.webp)
 
@@ -98,11 +84,7 @@ Replay recorded search expansions and local optimization histories. Inspect gene
 
 ### Adversarial traffic
 
-The delivery agent maximizes negative estimated cost while the traffic agent attempts to increase cost through temporary congestion penalties.
-
-Select Minimax or Alpha-Beta and adjust search depth.
-
-A cycle-breaking fallback makes the controller hybrid rather than pure Minimax; dynamic optimality is not guaranteed.
+The delivery agent maximizes negative estimated cost while the traffic agent attempts to increase cost through temporary congestion penalties. Select Minimax or Alpha-Beta and adjust search depth. A cycle-breaking fallback makes the controller hybrid rather than pure Minimax; dynamic optimality is not guaranteed.
 
 | Settings | Running mission |
 | --- | --- |
@@ -126,39 +108,11 @@ A cycle-breaking fallback makes the controller hybrid rather than pure Minimax; 
 | Simulated Annealing | 223.7 | 2.30 | 70% |
 | Genetic Algorithm | 221 | 23.23 | 100% |
 
-### Key performance achievements
-
-| Metric | Result |
-| --- | ---: |
-| Total benchmark experiments | 110 |
-| Successful benchmark runs | 100% |
-| Optimal static route cost | 221 |
-| Optimal route steps | 62 |
-| UCS expanded states | 7,118 |
-| A* H2 expanded states | 352 |
-| A* H2 state expansion reduction | 95.05% |
-| Alpha-Beta node reduction at depth six | 68.36% |
-
-All 110 benchmark runs completed successfully. The static optimal cost of 221 was cross-checked with UCS and enumeration of all 120 delivery permutations.
-
-A* H2 expanded 352 states versus 7,118 for UCS, achieving approximately 95.05% fewer state expansions while preserving optimality in the baseline environment.
-
-At depth six, Alpha-Beta reduced searched nodes by 68.36% in the recorded adversarial benchmark.
-
-These are results for the supplied environment, not universal performance guarantees. Timings vary by machine.
+All 110 benchmark runs completed successfully. The static optimal cost of 221 was cross-checked with UCS and enumeration of all 120 delivery permutations. A* H2 expanded 352 states versus 7,118 for UCS (about 95% fewer). At depth six, Alpha-Beta reduced searched nodes by 68.36% in the recorded adversarial benchmark. These are results for the supplied environment, not universal performance guarantees. Timings vary by machine.
 
 ![Benchmark dashboard](assets/screenshots/performance-dashboard.webp)
 
-Open [phase2_dashboard.html](phase2_dashboard.html) locally for the interactive dashboard.
-
-### Raw experimental results
-
-- [All benchmark runs](phase2_all_runs.csv)
-- [Algorithm comparison](phase2_comparison.csv)
-- [Local search results](local_search_results.csv)
-- [Adversarial traffic results](traffic_results.csv)
-
-### Local optimization convergence
+Explore the [live interactive dashboard](https://seif-abouelkhair.github.io/AI-Delivery-Route-Optimizer/) hosted on GitHub Pages, or open [phase2_dashboard.html](phase2_dashboard.html) locally. Raw results: [all runs](phase2_all_runs.csv), [comparison](phase2_comparison.csv), [local search](local_search_results.csv), [traffic](traffic_results.csv).
 
 ![Local search convergence](local_search_convergence.png)
 
@@ -178,43 +132,7 @@ flowchart TD
     F --> I[Benchmark and visualization]
 ```
 
-## Continuous Integration
-
-The project uses GitHub Actions to automatically validate the algorithm implementations whenever changes are pushed to the main branch or submitted through a pull request.
-
-The CI pipeline runs on Ubuntu with Python 3.14 and includes:
-
-- Dependency installation.
-- Python syntax validation.
-- Heuristic correctness and consistency checks.
-- Informed search validation.
-- Local optimization testing.
-- AI autopilot testing.
-- Human vs AI comparison testing.
-- Minimax and Alpha-Beta validation.
-- Adversarial traffic controller testing.
-- Search visualization engine testing.
-
-```mermaid
-flowchart LR
-    A[Git Push] --> B[GitHub Actions]
-    B --> C[Install Dependencies]
-    C --> D[Syntax Validation]
-    D --> E[Algorithm Tests]
-    E --> F[CI Status]
-```
-
-The initial CI workflow completed successfully.
-
-The pipeline validates the algorithm engines and supporting components. It does not perform automated graphical interface testing.
-
-[View automated test results](https://github.com/Seif-Abouelkhair/AI-Delivery-Route-Optimizer/actions)
-
 ## Reproduce results
-
-Run the following commands from an environment with the project dependencies installed.
-
-### Algorithm validation
 
 ```powershell
 python test_heuristics.py
@@ -225,33 +143,35 @@ python human_vs_ai.py
 python minimax.py
 python traffic_controller.py
 python search_trace.py
-```
-
-### Benchmarking and visualization
-
-```powershell
 python benchmark.py
 python plot_comparison.py
 python plot_convergence.py
 ```
 
-## Technologies
+## Build and deployment
 
-| Technology | Purpose |
-| --- | --- |
-| Python | Core algorithms and application logic |
-| Pygame | Interactive simulation and graphical interface |
-| NumPy | Numerical computation |
-| Pandas | Experimental data analysis |
-| Matplotlib | Performance and convergence visualization |
-| Plotly | Interactive performance dashboards |
-| NetworkX | Graph visualization and analysis |
-| Git | Version control |
-| GitHub Actions | Continuous integration and automated testing |
+GitHub Actions runs automated algorithm checks. The Windows executable is built locally with PyInstaller and published manually as a GitHub release asset. The interactive Plotly dashboard is published through GitHub Pages from `main` / `docs`.
 
-## Releases
+### Rebuild the Windows executable
 
-Versioned releases and downloadable source code archives are available on the [Releases page](https://github.com/Seif-Abouelkhair/AI-Delivery-Route-Optimizer/releases).
+From the repository root in PowerShell:
+
+```powershell
+python -m venv .buildvenv
+.\.buildvenv\Scripts\python.exe -m pip install -r requirements.txt
+.\.buildvenv\Scripts\python.exe -m pip install pyinstaller
+.\.buildvenv\Scripts\python.exe -m PyInstaller --noconfirm --clean --onefile --windowed --add-data "phase2_dashboard.html;." --name "AI-Delivery-Route-Optimizer" final_game.py
+```
+
+The executable is generated at `dist/AI-Delivery-Route-Optimizer.exe`. The build includes the HTML dashboard. The build environment and generated executable are excluded from source control.
+
+### Update the live dashboard
+
+After regenerating `phase2_dashboard.html`, copy it to `docs/index.html`, commit the updated file and push to `main`. GitHub Pages publishes the updated dashboard.
+
+## Limitations
+
+This is a simulated single-vehicle routing problem, not a real-world navigation system. The static model excludes capacity constraints, delivery time windows and changing traffic. Local search and finite-depth adversarial planning do not guarantee globally optimal solutions. Benchmark results describe one fixed city instance and are not universal performance rankings.
 
 ## Engineering contributions
 
@@ -261,10 +181,6 @@ Versioned releases and downloadable source code archives are available on the [R
 - Implemented search and optimization algorithms, heuristic validation and reproducible benchmarking.
 - Built the interactive simulator, search playback, human-route comparison and adversarial traffic controller.
 - Developed visual analytics and automated correctness checks.
-- Configured continuous integration, version control and software releases.
+- Configured GitHub Actions CI, packaged the standalone Windows application and published the interactive dashboard through GitHub Pages.
 
 The project originated in a university team submission; the implementation contributions described above reflect the developer's account of his individual work.
-
----
-
-Developed by **[Seif Ahmed Abouelkhair](https://github.com/Seif-Abouelkhair)**.
